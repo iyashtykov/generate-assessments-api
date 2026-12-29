@@ -26,8 +26,8 @@ One assessment takes 2-5 seconds, a code test 12-15 seconds.
 
 ## Install
 
-1. Organization → Extensions → Add extension → `https://github.com/iyashtykov/generate-assessments-api`, then activate it with the plug icon.
-2. Course → Overview → assignment Settings → Virtual Coach: turn on **Generate assessments API**, save. To turn it on for the whole course use Course → Extensions.
+1. Organization → Extensions → Add extension → `https://github.com/iyashtykov/generate-assessments-api`, then activate it with the plug icon and confirm with **Yes**.
+2. Publish the assignment: only published ones are in the course Overview. Then Course → Overview → assignment Settings → Virtual Coach: turn on **Generate assessments API**, save. To turn it on for the whole course, without publishing, use Course → Extensions.
 3. Open the assignment for editing (course → Edit Assignments) and reload the page if it was open.
 
 After a change in `index.js` or `metadata.json` create a new GitHub release, then press **Check for Updates** in the organization extensions.
